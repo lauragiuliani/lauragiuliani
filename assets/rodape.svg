@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150">
+  <defs>
+    <linearGradient id="w" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F7B8CF"/><stop offset="1" stop-color="#CDB7F0"/></linearGradient>
+    <g id="fl" fill="#F6A9C4"><ellipse cx="0" cy="-9" rx="5" ry="9"/><ellipse cx="0" cy="-9" rx="5" ry="9" transform="rotate(72)"/><ellipse cx="0" cy="-9" rx="5" ry="9" transform="rotate(144)"/><ellipse cx="0" cy="-9" rx="5" ry="9" transform="rotate(216)"/><ellipse cx="0" cy="-9" rx="5" ry="9" transform="rotate(288)"/><circle r="4" fill="#FFE08A"/></g>
+    <style>
+      .wave{animation:wave 8s ease-in-out infinite alternate}
+      @keyframes wave{from{transform:translateX(0)}to{transform:translateX(-80px)}}
+      .bob{animation:bob 4s ease-in-out infinite}.b2{animation-delay:-1.3s}.b3{animation-delay:-2.6s}
+      @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+    </style>
+  </defs>
+  <g class="wave"><path d="M0 110 C 150 80, 300 140, 450 110 S 750 80, 900 110 S 1150 140, 1300 105 V150 H0Z" fill="url(#w)" opacity=".55"/></g>
+  <path d="M0 125 C 200 105, 350 150, 600 125 S 1000 105, 1200 130 V150 H0Z" fill="url(#w)" opacity=".8"/>
+  <g class="bob"><g transform="translate(420 62)"><use href="#fl"/></g></g>
+  <g class="bob b2"><g transform="translate(780 62)"><use href="#fl"/></g></g>
+  <g class="bob b3"><g transform="translate(1120 85) scale(.8)"><use href="#fl"/></g></g>
+  <g class="bob b2"><g transform="translate(80 80) scale(.8)"><use href="#fl"/></g></g>
+  <rect x="455" y="38" width="290" height="46" rx="23" fill="#FDE6EE"/>
+  <text x="600" y="70" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="26" fill="#8A3F6E">obrigada pela visita ♡</text>
+</svg>
