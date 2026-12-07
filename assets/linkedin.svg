@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="64" viewBox="0 0 360 64">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F7B8CF"/><stop offset="1" stop-color="#CDB7F0"/></linearGradient>
+    <style>.s{animation:s 3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes s{0%,100%{transform:rotate(0)}50%{transform:rotate(20deg)}}</style>
+  </defs>
+  <rect x="2" y="2" width="356" height="60" rx="30" fill="url(#g)"/>
+  <rect x="22" y="16" width="32" height="32" rx="7" fill="#6B3F7A"/>
+  <text x="38" y="40" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="19" fill="#FDE6EE">in</text>
+  <text x="70" y="40" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="21" fill="#4E2A5C">vamos conversar no LinkedIn</text>
+  <g transform="translate(338 32)"><path class="s" d="M0-9 L2.2-2.2 L9 0 L2.2 2.2 L0 9 L-2.2 2.2 L-9 0 L-2.2-2.2Z" fill="#FFF"/></g>
+</svg>
