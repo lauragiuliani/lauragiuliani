@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FDE6EE"/>
+      <stop offset="0.55" stop-color="#F1E4F8"/>
+      <stop offset="1" stop-color="#E6DAF5"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6B3F7A"/>
+      <stop offset="0.5" stop-color="#B0487A"/>
+      <stop offset="1" stop-color="#6B3F7A"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+    <clipPath id="card"><rect width="1200" height="340" rx="28"/></clipPath>
+    <g id="flower">
+      <g fill="#F6A9C4">
+        <ellipse cx="0" cy="-11" rx="6" ry="11"/>
+        <ellipse cx="0" cy="-11" rx="6" ry="11" transform="rotate(72)"/>
+        <ellipse cx="0" cy="-11" rx="6" ry="11" transform="rotate(144)"/>
+        <ellipse cx="0" cy="-11" rx="6" ry="11" transform="rotate(216)"/>
+        <ellipse cx="0" cy="-11" rx="6" ry="11" transform="rotate(288)"/>
+      </g>
+      <circle r="5" fill="#FFE08A"/>
+    </g>
+    <g id="flower2">
+      <g fill="#C9B2EC">
+        <ellipse cx="0" cy="-9" rx="5" ry="9"/>
+        <ellipse cx="0" cy="-9" rx="5" ry="9" transform="rotate(60)"/>
+        <ellipse cx="0" cy="-9" rx="5" ry="9" transform="rotate(120)"/>
+        <ellipse cx="0" cy="-9" rx="5" ry="9" transform="rotate(180)"/>
+        <ellipse cx="0" cy="-9" rx="5" ry="9" transform="rotate(240)"/>
+        <ellipse cx="0" cy="-9" rx="5" ry="9" transform="rotate(300)"/>
+      </g>
+      <circle r="4" fill="#FFF4D6"/>
+    </g>
+    <path id="spark" d="M0-10 L2.5-2.5 L10 0 L2.5 2.5 L0 10 L-2.5 2.5 L-10 0 L-2.5-2.5Z" fill="#B0487A"/>
+    <style>
+      .blob{animation:drift 14s ease-in-out infinite alternate}
+      .b2{animation-duration:18s;animation-delay:-6s}
+      .b3{animation-duration:22s;animation-delay:-3s}
+      @keyframes drift{from{transform:translate(0,0)}to{transform:translate(60px,30px)}}
+      .float{animation:float 6s ease-in-out infinite}
+      .f2{animation-delay:-2s}.f3{animation-delay:-4s}
+      @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+      .spin{transform-box:fill-box;transform-origin:center;animation:spin 20s linear infinite}
+      @keyframes spin{to{transform:rotate(360deg)}}
+      .tw{transform-box:fill-box;transform-origin:center;animation:tw 2.8s ease-in-out infinite}
+      .t2{animation-delay:-1s}.t3{animation-delay:-2s}
+      @keyframes tw{0%,100%{opacity:.25;transform:scale(.6)}50%{opacity:1;transform:scale(1)}}
+      .fade{opacity:0;animation:fade 1.2s ease-out forwards}
+      .d1{animation-delay:.2s}.d2{animation-delay:.6s}.d3{animation-delay:1s}
+      @keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+      .line{stroke-dasharray:260;stroke-dashoffset:260;animation:draw 1.6s 1s ease-out forwards}
+      @keyframes draw{to{stroke-dashoffset:0}}
+    </style>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <circle class="blob" cx="140" cy="60" r="130" fill="#F7B8CF" opacity=".55" filter="url(#blur)"/>
+    <circle class="blob b2" cx="1060" cy="280" r="150" fill="#CDB7F0" opacity=".6" filter="url(#blur)"/>
+    <circle class="blob b3" cx="900" cy="40" r="90" fill="#FBD3E0" opacity=".7" filter="url(#blur)"/>
+    <!-- leafy vine left -->
+    <path d="M-10 300 C 80 250, 120 300, 200 250 S 300 230, 330 270" fill="none" stroke="#B9A4D9" stroke-width="2" opacity=".7"/>
+    <ellipse cx="120" cy="272" rx="14" ry="6" fill="#D5C6EE" transform="rotate(-30 120 272)"/>
+    <ellipse cx="250" cy="246" rx="14" ry="6" fill="#D5C6EE" transform="rotate(20 250 246)"/>
+    <!-- leafy vine right -->
+    <path d="M1210 40 C 1120 90, 1080 40, 1000 90 S 900 110, 870 70" fill="none" stroke="#E9A3BF" stroke-width="2" opacity=".7"/>
+    <ellipse cx="1080" cy="66" rx="14" ry="6" fill="#F7C6D7" transform="rotate(-30 1080 66)"/>
+    <ellipse cx="950" cy="94" rx="14" ry="6" fill="#F7C6D7" transform="rotate(20 950 94)"/>
+    <!-- flowers -->
+    <g class="float"><g transform="translate(200 250)"><use href="#flower" class="spin"/></g></g>
+    <g class="float f2"><g transform="translate(300 305) scale(.7)"><use href="#flower2" class="spin"/></g></g>
+    <g class="float f3"><g transform="translate(70 120) scale(.8)"><use href="#flower2" class="spin"/></g></g>
+    <g class="float"><g transform="translate(1000 90) scale(1.1)"><use href="#flower" class="spin"/></g></g>
+    <g class="float f3"><g transform="translate(870 70) scale(.7)"><use href="#flower" class="spin"/></g></g>
+    <g class="float f2"><g transform="translate(1110 220) scale(.9)"><use href="#flower2" class="spin"/></g></g>
+    <!-- sparkles -->
+    <use href="#spark" class="tw" x="300" y="90"/>
+    <use href="#spark" class="tw t2" x="930" y="250" transform="scale(1)"/>
+    <use href="#spark" class="tw t3" x="1130" y="130"/>
+    <use href="#spark" class="tw t2" x="160" y="190"/>
+    <!-- text -->
+    <g text-anchor="middle">
+      <text class="fade d1" x="600" y="112" font-family="Helvetica, Arial, sans-serif" font-size="16" letter-spacing="7" fill="#8A5C93">OLÁ, EU SOU A</text>
+      <text class="fade d2" x="600" y="190" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="78" fill="url(#name)">Laura Giuliani</text>
+      <text class="fade d3" x="600" y="262" font-family="Helvetica, Arial, sans-serif" font-size="19" letter-spacing="2" fill="#6B3F7A">Analista de Negócios  ·  Processos  ·  Requisitos  ·  Dados</text>
+    </g>
+    <path class="line" d="M470 222 H 730" stroke="#E4A0BD" stroke-width="1.5" fill="none"/>
+    <g transform="translate(600 222) scale(.55)"><use href="#flower"/></g>
+  </g>
+</svg>
